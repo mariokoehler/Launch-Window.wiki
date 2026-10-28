@@ -1,0 +1,19 @@
+Each group has five skills, from 0 to 100. Astronauts: leadership, piloting, EVA, science and fitness. Engineers: rockets, space probes, human-rated rockets, crewed spacecraft and EVA suits. Flight controllers: Propulsion, Trajectory & guidance, Spacecraft systems, Crew & payload, and Mission operations.
+
+## Basic training
+
+Every new hire starts with it, and you can't skip it or cut it short, though bad luck can add a season or make a trainee fail and leave: 4 seasons for astronauts, 2 for engineers and 2 for controllers. When it ends, one of their skills grows.
+
+## Advanced and permanent training
+
+Advanced training takes 3 seasons and raises the skill you choose. Permanent training repeats advanced rounds until the skill reaches the level you set, and stops early once a round gains next to nothing. Pulling someone out pays the share of the round done; Expert training pays nothing. Training is free.
+
+Growth slows as a skill nears 100, and a higher learning potential makes it faster.
+
+## On the job
+
+Skills also grow at work: engineers on R&D, astronauts aboard a mission, controllers and CAPCOM at their consoles. Training keeps people busy, which is good for morale, but nobody in training can work.
+
+Someone sidelined by a random event or an R&D decision can't train, work, fly or go on tour until it ends, and their morale holds meanwhile. The rosters show the seasons left.
+
+**See also:** [Experts](Experts) · [Hiring](Hiring) · [Morale, resigning and retiring](Morale%2C-resigning-and-retiring)

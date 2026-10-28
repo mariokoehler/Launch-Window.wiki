@@ -1,0 +1,21 @@
+The Intelligence Office's level, from 0 to 3, is a budget dial. Set a target, and the level moves one step toward it each turn, so a change always takes time; in debt it drops a step each turn, whatever the target. Levels 0 to 3 cost 0, 150, 350 or 700 a season, paid with the running costs.
+
+## What each level brings
+
+A level keeps what the levels below it bring, and gives as many actions a season as its number. Unused actions don't carry over.
+
+- Level 1: a background check shows one of a candidate's traits at once. Each new candidate also has a 20 % chance to show one by itself.
+- Level 2: an agency assessment looks at one area of a rival: their R&D, their programs and plans, or their personnel. Each season there's also a 25 % chance of a tidbit about a rival.
+- Level 3: a personnel file on one of a rival's people, which a poaching offer needs. Tidbits come 40 % of the time.
+
+Assessments and files give ranges, narrower the higher your level stands over theirs. A background check can come back with no notable traits.
+
+Keep looking at the same area of the same rival and the ranges tighten: an assessment within 2 turns of your last dossier there is a follow-up, and each follow-up narrows its ranges by 3 points either side, down to ±2. A longer gap starts the count again. The dossier's stamp shows which look it was.
+
+## Odds, and getting caught
+
+An operation against a rival succeeds 85 % of the time, less 15 points for each level of the rival's own Intelligence Office, down to 40 %. A failed operation learns nothing, and is caught 10 % of the time plus 10 % per rival level. Caught, you lose 20 prestige and the rival learns who sent it and your level, but you learn theirs.
+
+There is no sabotage: intelligence only ever finds things out.
+
+**See also:** [Poaching](Poaching) · [The race](The-race) · [Hiring](Hiring)
