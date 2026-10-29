@@ -1,5 +1,8 @@
 The engineers on one component's R&D are a team. A mission in flight has two: the crew with CAPCOM, and the flight controllers. Someone working alone is a team of one.
 
+[![A crew's and the controllers' chemistry, and why, while assembling a mission.](images/help/people-assemble.png)](images/help/people-assemble.png)
+*A crew's and the controllers' chemistry, and why, while assembling a mission.*
+
 A team's chemistry scales its output by up to 15 % either way: the reliability its R&D gains, or its contribution to each mission step.
 
 ## Rapport

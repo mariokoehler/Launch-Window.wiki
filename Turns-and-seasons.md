@@ -1,5 +1,8 @@
 Launch Window is played in turns, and each turn is one season of game time. The date is the same for every agency; the game starts in Winter 1955.
 
+[![The Space Complex. The header shows the season and the countdown to the next turn.](images/help/hub-nasa-summer-upgrading.jpg)](images/help/hub-nasa-summer-upgrading.jpg)
+*The Space Complex. The header shows the season and the countdown to the next turn.*
+
 ## During a turn
 
 Log in whenever it suits you and give your orders: hire and train people, put engineers on R&D, open programs, plan and launch missions. Each order is saved on the server as you give it, and the screens show its effect at once, such as the funds it cost.

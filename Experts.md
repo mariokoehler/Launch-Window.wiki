@@ -1,5 +1,8 @@
 An astronaut or flight controller with a skill of 80 or more can train to become an Expert in it; engineers can't. Each season of Expert training succeeds with a chance from 25 % (at 80) to 35 % (at 100), and the skill doesn't grow meanwhile. The Expert mark is for good, and a career can collect several.
 
+[![Training an astronaut toward Expert in a skill.](images/help/ac-train-expert.png)](images/help/ac-train-expert.png)
+*Training an astronaut toward Expert in a skill.*
+
 ## Rescues
 
 When a step's first roll fails, every Expert in a skill the step involves helps with the saving throw, whether they're aboard, idle or training. Each closes part of the gap to a certain rescue: 50, 40 and 10 % on their first, second and third use in a turn, then nothing.

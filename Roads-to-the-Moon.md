@@ -1,5 +1,8 @@
 Several programs can land a crew on the Moon. Each is a Moon program with its Earth-orbit tests: open the tests and the Moon flights cost nothing to open. Headquarters compares them side by side: on the Moon's page, Lunar expeditions, "Compare the roads to the Moon".
 
+[![The roads to the Moon side by side.](images/help/roads-nasa.png)](images/help/roads-nasa.png)
+*The roads to the Moon side by side.*
+
 ## How they differ
 
 - Direct ascent: one ship flies to the Moon, lands whole and comes back. Few parts and few flights, but the biggest rocket.

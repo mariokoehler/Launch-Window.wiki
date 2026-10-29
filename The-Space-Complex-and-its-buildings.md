@@ -1,5 +1,8 @@
 Your agency lives in the Space Complex, the hub. Click a building to go in; the chips along the bottom of every screen lead to the same places.
 
+[![The Space Complex: point at a building to see its name.](images/help/hub-soviet-hover-hq.jpg)](images/help/hub-soviet-hover-hq.jpg)
+*The Space Complex: point at a building to see its name.*
+
 ## What each building does
 
 - VAB: rocket programs and Rocket R&D.
@@ -12,6 +15,9 @@ Your agency lives in the Space Complex, the hub. Click a building to go in; the 
 - Intelligence Office: its level, its operations against rivals, personnel files and poaching offers.
 
 ## Levels
+
+[![Inside Headquarters: the building's level, and its Upgrade button.](images/help/hq-overview.png)](images/help/hq-overview.png)
+*Inside Headquarters: the building's level, and its Upgrade button.*
 
 Five buildings have levels, and each level raises a cap:
 

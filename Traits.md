@@ -1,5 +1,8 @@
 People have none, one or two hidden traits. A trait shows itself after a few seasons of work in teams, or sooner when it matters, and the turn report says so. Only seasons in a team count, on R&D or on a mission in flight; training and PR duty don't. Once the reveal window has passed, a person's page says there's nothing more to discover.
 
+[![A person's page, with their traits and relationships.](images/help/people-trait-tooltip.png)](images/help/people-trait-tooltip.png)
+*A person's page, with their traits and relationships.*
+
 ## Their own work
 
 - Workaholic: 10 % more R&D gain, but loses morale 3 times as fast when idle.

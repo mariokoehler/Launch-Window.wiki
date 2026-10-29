@@ -1,5 +1,8 @@
 An idle astronaut can go on PR duty: tours and public appearances instead of training, until you recall them, which is free and immediate.
 
+[![Sending an astronaut on PR duty.](images/help/ac-pr-dialog.png)](images/help/ac-pr-dialog.png)
+*Sending an astronaut on PR duty.*
+
 ## What it earns
 
 Each season on tour earns prestige: a tenth of their Leadership, plus 3 for each flight they've completed as crew and 5 for each that set a first in the game, at most 25. With several on tour, they earn 100, 60 and 30 % in order of yield, and anyone after that nothing.

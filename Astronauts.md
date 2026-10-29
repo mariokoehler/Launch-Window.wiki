@@ -1,8 +1,14 @@
 Astronauts fly crewed missions and sit at CAPCOM. Each crew seat reads one person's skill, and everyone aboard grows all five of their skills from the flight.
 
+[![The Astronaut Complex.](images/help/ac-overview.png)](images/help/ac-overview.png)
+*The Astronaut Complex.*
+
 When not flying they can train, or go on PR duty to earn prestige.
 
 ## Rocket-plane wings
+
+[![An astronaut with rocket-plane wings.](images/help/progression-wings-person.png)](images/help/progression-wings-person.png)
+*An astronaut with rocket-plane wings.*
 
 An astronaut who flies a rocket plane and lands it earns their wings, for good. Every capsule step they pilot gains 4 points on its success chance (no more with two such pilots on one step). The mission plan marks those steps, and the Astronaut Complex the pilots who have them.
 

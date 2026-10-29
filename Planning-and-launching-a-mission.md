@@ -1,6 +1,12 @@
 Missions are planned in Headquarters, from the mission configurations of your open programs. A configuration says how many seasons it lasts, what it pays, which goals it can reach, and the crew and consoles it needs.
 
+[![A program's mission configurations in Headquarters.](images/help/plan-configs.jpg)](images/help/plan-configs.jpg)
+*A program's mission configurations in Headquarters.*
+
 ## The steps of planning
+
+[![Assembling a mission: the crew, CAPCOM and the flight controllers' consoles.](images/help/plan-assemble.png)](images/help/plan-assemble.png)
+*Assembling a mission: the crew, CAPCOM and the flight controllers' consoles.*
 
 - Pick a configuration, and look at its steps and their odds.
 - Pick the rockets.

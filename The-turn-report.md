@@ -1,5 +1,8 @@
 After each resolution the turn report tells you what happened. It opens by itself when you come into the game after a turn, and the Turn report button on the hub opens it again; a gold dot marks one you haven't read. You can page back to earlier turns' reports too.
 
+[![A turn report: the summary across the top, then missions, R&D, people and the budget.](images/help/report.png)](images/help/report.png)
+*A turn report: the summary across the top, then missions, R&D, people and the budget.*
+
 ## What it shows
 
 - missions flown, step by step, with the prestige won or lost and goals reached ("first in the game!");

@@ -1,10 +1,16 @@
 Once you have shown you can fly something, clients pay you to fly it again. Contracts pay money, never prestige, and they fly hardware you already have, so they need no new R&D. Rival agencies compete for the same contracts.
 
+[![Headquarters, with the Contracts board's card on the right.](images/help/contracts-hq-active.png)](images/help/contracts-hq-active.png)
+*Headquarters, with the Contracts board's card on the right.*
+
 ## Unlocking a line
 
 Some of a program's flights carry the contract icon. Once every marked flight of the program has succeeded, its category becomes a contract line for you, for good. You qualify for a line's contracts while a program you unlocked it with is open, so a program's upkeep now buys a chance at contracts too.
 
 ## The board
+
+[![The board: your contract, your record, and the contracts on offer.](images/help/contracts-active.png)](images/help/contracts-active.png)
+*The board: your contract, your record, and the contracts on offer.*
 
 Headquarters' Contracts screen shows every listing on offer, the same for every agency. Only lines some agency can fly are listed. A listing stays 3 turns unless it is awarded first, and new ones are posted when a turn resolves.
 

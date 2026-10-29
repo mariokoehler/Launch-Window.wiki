@@ -2,6 +2,9 @@ Now and then, mostly while you wait between flights, the game puts a decision to
 
 ## Deciding
 
+[![An R&D decision on a component's card.](images/help/decision-tradeoff.png)](images/help/decision-tradeoff.png)
+*An R&D decision on a component's card.*
+
 Each option says what it shows in advance; some show nothing. Choose one and the outcome is worked out at once: the card shows what happened, and the reliability bar moves with it. The luck is drawn when the decision comes, so it can't be rerolled; the option and the people you pick set the odds it's read against.
 
 Where the odds depend on someone, such as an overseer's skill or a pair's rapport, or on your Intelligence Office's level, the option shows them for the people you pick. If the component's team is gone, only the option marked “If you don't decide” is left.
@@ -17,6 +20,9 @@ When the turn resolves, an open decision takes the option marked “If you don't
 A good outcome can lead somewhere: a later quiet season may bring a follow-up about the same component, with more at stake.
 
 ## Hands-on
+
+[![A hands-on puzzle, planned round by round.](images/help/handson-planning.png)](images/help/handson-planning.png)
+*A hands-on puzzle, planned round by round.*
 
 Some decisions are a short campaign you can run yourself, or leave to the team. Run it, and you plan up to 4 rounds of 3 commands. Each command spends some of what you hold and makes something else; what it costs is paid when you queue it, what it makes comes only when the round runs, so it can't pay for another command the same round.
 

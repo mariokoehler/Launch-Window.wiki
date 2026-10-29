@@ -1,5 +1,8 @@
 Each season can bring one bad event (5 % chance) and one good one (20 %). Each is picked from those that fit the moment: a setback only hits a component in R&D, for example. They're in the turn report and the Public Affairs Office's news.
 
+[![Random events in the turn report's news, under the season's real story.](images/help/report-news.png)](images/help/report-news.png)
+*Random events in the turn report's news, under the season's real story.*
+
 ## Bad
 
 - someone's basic training runs a season longer, or fails;

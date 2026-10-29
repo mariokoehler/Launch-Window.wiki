@@ -2,6 +2,9 @@ A program opens the missions you can fly: Sputnik 1 its satellite flights, Vosto
 
 ## Opening a program
 
+[![A program's details: what it costs to open and the components it grants.](images/help/hq-details-vostok.jpg)](images/help/hq-details-vostok.jpg)
+*A program's details: what it costs to open and the components it grants.*
+
 - It needs a free place in Headquarters. Each Headquarters level runs more programs at once.
 - Most programs need goals reached first: Headquarters lists them with what they need.
 - The price is the opening cost, less a discount when a related program is already open (sometimes all of it), plus the creation cost of each component you don't own yet. A component you kept from a closed program costs nothing.
@@ -19,6 +22,9 @@ After opening, the game offers to put engineers on any of its components that no
 The advisor on the hub says what each stage opens.
 
 ## Closing a program
+
+[![Open programs, each with its components' R&D and its next goal.](images/help/hq-open-programs.png)](images/help/hq-open-programs.png)
+*Open programs, each with its components' R&D and its next goal.*
 
 Closing gives no refund. Its components that no other open program uses go inactive and their engineers are released, but you keep the components with their reliability, so reopening later costs only the opening cost. A program can't close while one of its missions is in flight.
 

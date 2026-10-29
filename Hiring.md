@@ -1,5 +1,8 @@
 Each season every department gets a fresh pool of 10 candidates. The happier the department (its average morale), the better the candidates. Some press stories add extra candidates for a season or two, a few of them from the best quality band.
 
+[![Recruiting engineers in the SET Centre.](images/help/hire.png)](images/help/hire.png)
+*Recruiting engineers in the SET Centre.*
+
 Hiring is free apart from the salary, between 25 and 60 a season. You can pay a signing bonus of one season's salary to start the new hire's morale 10 % higher.
 
 ## Age

@@ -7,6 +7,12 @@ The Museum is the scoreboard and the archive. Its tabs:
 - Encyclopedia: explainers on how the real thing works, from orbits to heat shields. A gold dot marks one you haven't opened; the concept chips on the program and rocket screens open them too.
 - Archive: pages about the real missions that sent back memorable pictures, with their photos and, for some, their sound. A page opens for every agency in the game when any agency first reaches its goal, and the turn report says so; until then its card says which goal opens it. A finding's page opens only for those who know it, and once the race is decided every page opens.
 
+[![The Museum's Achievements tab: every goal, reached or open.](images/help/museum-achievements.png)](images/help/museum-achievements.png)
+*The Museum's Achievements tab: every goal, reached or open.*
+
+[![The Encyclopedia tab: explainers on how the real thing works.](images/help/museum-encyclopedia.png)](images/help/museum-encyclopedia.png)
+*The Encyclopedia tab: explainers on how the real thing works.*
+
 Above the archive's pages: your findings, what each makes safer, with Publish while it's still classified; then the theories of the day, the questions your scientists raised and those a flight settled, with the paper's science page and the archive's pages about the flight. They're flavour only.
 
 In the race and achievements tables, a First's tag opens the newspaper's front page about it.

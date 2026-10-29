@@ -2,6 +2,9 @@ Every rocket, capsule, satellite and probe has a reliability: the base chance th
 
 ## Engineers on R&D
 
+[![Payload R&D: each component's reliability, its ceilings and the engineers on it.](images/help/payload-rnd.png)](images/help/payload-rnd.png)
+*Payload R&D: each component's reliability, its ceilings and the engineers on it.*
+
 Up to 4 engineers from the SET Centre (SET: scientists, engineers and technicians) can work on one component at once, and each season they raise its reliability. The first slot gains the most and each further slot a little less, so a fourth engineer still helps, only less than the first. Each season's gain shrinks as the component nears its R&D ceiling, so the last points come slowest.
 
 An engineer's skill for that kind of component matters most; the assign dialog lists the idle engineers best first. The team's chemistry then scales what it gains.

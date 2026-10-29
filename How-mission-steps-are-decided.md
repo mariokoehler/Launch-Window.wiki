@@ -2,9 +2,15 @@ Each season of a mission is a series of steps, such as the launch, reaching orbi
 
 ## The first roll
 
+[![The mission plan's odds for every step.](images/help/plan-assessment.png)](images/help/plan-assessment.png)
+*The mission plan's odds for every step.*
+
 A step's chance is the reliability of the components it involves, weighted by how much each matters to it. Goals the mission depends on, and findings you know, move it too (see Prestige and goals, and Findings). Once that's above 65 % and the crew is involved, the crew's skill counts for 20 % of the chance, so a weak crew can lower the odds.
 
 ## The saving throw
+
+[![The replay of a step that went wrong and was saved by the controllers.](images/help/replay-step.png)](images/help/replay-step.png)
+*The replay of a step that went wrong and was saved by the controllers.*
 
 If the first roll fails, the flight controllers get a saving throw: the step's chance, scaled by the skills of the consoles it involves. If it works, the glitch is solved and the step counts as a success. If not, it's one of:
 

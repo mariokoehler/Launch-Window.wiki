@@ -6,6 +6,9 @@ Every new hire starts with it, and you can't skip it or cut it short, though bad
 
 ## Advanced and permanent training
 
+[![Starting advanced training in a skill.](images/help/set-training-advanced.png)](images/help/set-training-advanced.png)
+*Starting advanced training in a skill.*
+
 Advanced training takes 3 seasons and raises the skill you choose. Permanent training repeats advanced rounds until the skill reaches the level you set, and stops early once a round gains next to nothing. Pulling someone out pays the share of the round done; Expert training pays nothing. Training is free.
 
 Growth slows as a skill nears 100, and a higher learning potential makes it faster.

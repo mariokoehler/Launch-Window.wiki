@@ -1,5 +1,8 @@
 Your agency starts with 25,000 in funds, 250 prestige and 3,000 in funding a season.
 
+[![The Public Affairs Office: funds, running costs, prestige and the funding reviews.](images/help/pao.png)](images/help/pao.png)
+*The Public Affairs Office: funds, running costs, prestige and the funding reviews.*
+
 ## Income
 
 Funding is the main income. Missions and goals pay prestige, not money, and prestige sets your funding. Money also comes from contracts, from refunds when you scrub or cancel a mission, and from turning prestige into funds while in debt.

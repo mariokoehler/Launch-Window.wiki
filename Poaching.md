@@ -2,6 +2,9 @@ Rival agencies can lure away your engineers and flight controllers, and you can 
 
 ## Making an offer
 
+[![Making an offer to a rival's controller.](images/help/poach-offer.png)](images/help/poach-offer.png)
+*Making an offer to a rival's controller.*
+
 You need a personnel file on the person, which takes an Intelligence Office at level 3. From the file, you offer a raise over their salary of +25, +50 or +100 %. You can make 1 offer a season; it uses no intelligence action and can be cancelled until the turn resolves.
 
 When the turn resolves, the person must have been with their agency at least 4 seasons, not have been approached in the last 4, and be neither training nor on a mission. Otherwise the offer lapses, and they never hear of it. Engineers on R&D can be approached; if one leaves, their place on the team frees at once.
@@ -13,6 +16,9 @@ If they come, you pay the new salary from then on, plus a signing bonus of one s
 Someone who comes over keeps their skills, Expert marks, career and any ambition. They start idle at loyalty 50, and only the trait your file showed is known; the rest are hidden again.
 
 ## Defending your people
+
+[![A department's standing order on matching rivals' offers.](images/help/poach-set-retention.png)](images/help/poach-set-retention.png)
+*A department's standing order on matching rivals' offers.*
 
 Offers arrive while you're away, so your defence is a standing order. For each department, set how far you match an offer: never, +25 %, +50 % or +100 %. A new agency matches up to +25 %. On a person's page you can override it: Keep at any price, or Let go.
 
