@@ -21,6 +21,7 @@
 - [Roads to the Moon](Roads-to-the-Moon)
 - [Component R&D](Component-R%26D)
 - [R&D decisions](R%26D-decisions)
+- [Hands-on campaigns](Hands-on-campaigns)
 - [Rockets](Rockets)
 
 **Missions**

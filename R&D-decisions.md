@@ -21,13 +21,6 @@ A good outcome can lead somewhere: a later quiet season may bring a follow-up ab
 
 ## Hands-on
 
-[![A hands-on puzzle, planned round by round.](images/help/handson-planning.png)](images/help/handson-planning.png)
-*A hands-on puzzle, planned round by round.*
+Some decisions are a hands-on campaign: a short week of testing you can plan yourself, round by round, or leave to the team. Its rules have a topic of their own, Hands-on campaigns.
 
-Some decisions are a short campaign you can run yourself, or leave to the team. Run it, and you plan up to 4 rounds of 3 commands. Each command spends some of what you hold and makes something else; what it costs is paid when you queue it, what it makes comes only when the round runs, so it can't pay for another command the same round.
-
-When the round runs, each command can fail (one less of what it mainly makes), go as planned, or go exceptionally well (one more). The team sets the odds: a fail is less likely the more skilled its best engineer, 10 % at best, and good chemistry makes an exceptional result likelier (20 % instead of 15 %). On a fail you may call in an expert for 1 shift to make it a normal result. Overtime never fails and gives a shift.
-
-Meet the objective by the last round for about a season and a half of R&D; meet the bonus, which ends the campaign at once, for about three. Falling short costs nothing. Once started, the campaign counts: unfinished when the turn resolves, it settles as it stands.
-
-**See also:** [Component R&D](Component-R%26D) · [Random events](Random-events)
+**See also:** [Hands-on campaigns](Hands-on-campaigns) · [Component R&D](Component-R%26D) · [Random events](Random-events)
