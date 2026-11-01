@@ -1,4 +1,4 @@
-An astronaut or flight controller with a skill of 80 or more can train to become an Expert in it; engineers can't. Each season of Expert training succeeds with a chance from 25 % (at 80) to 35 % (at 100), and the skill doesn't grow meanwhile. The Expert mark is for good, and a career can collect several.
+An astronaut or flight controller with a skill of 80 or more can train to become an Expert in it; engineers can't. Each season of Expert training succeeds with a chance from 25 % (at 80) to 35 % (at 100), and the skill doesn't grow meanwhile. The Expert mark is for good, and a person can only ever earn one: once they're an Expert in a skill, Expert training is closed to them.
 
 [![Training an astronaut toward Expert in a skill.](images/help/ac-train-expert.png)](images/help/ac-train-expert.png)
 *Training an astronaut toward Expert in a skill.*
