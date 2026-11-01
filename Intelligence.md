@@ -22,6 +22,10 @@ Keep looking at the same area of the same rival and the ranges tighten: an asses
 
 An operation against a rival succeeds 85 % of the time, less 15 points for each level of the rival's own Intelligence Office, down to 40 %. A failed operation learns nothing, and is caught 10 % of the time plus 10 % per rival level. Caught, you lose 20 prestige and the rival learns who sent it and your level, but you learn theirs.
 
+## Foreign hardware
+
+Your own side's hardware is always known. The other side's means little until your analysts explain it: each season there's a 25 % chance at level 1, 50 % at level 2 and 80 % at level 3 that they explain one program or rocket that an agency on the other side has open. Dossiers show what's been explained with a plain line on what it does and its nearest match on your side, and it opens a file; the rest show as a name, "not yet analysed". What they learn stays with you, even if the office shrinks, and a quiet season tells you nothing. Once the race is decided, everything is explained. In a game with nobody on the other side, none of this applies.
+
 There is no sabotage: intelligence only ever finds things out.
 
 **See also:** [Poaching](Poaching) · [The race](The-race) · [Hiring](Hiring)
