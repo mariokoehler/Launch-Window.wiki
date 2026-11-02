@@ -28,4 +28,11 @@ Goals open programs, and they change how missions fly. A mission can name goals 
 
 Astronauts on PR duty earn prestige, publishing a finding earns some, and random events can add or take some. An intelligence operation caught in the act, a lapsed contract, a crew lost on a contract flight and cancelling a mission in flight cost some; turning prestige into funds spends it.
 
-**See also:** [Money and the budget review](Money-and-the-budget-review) · [Winning the game](Winning-the-game) · [PR duty](PR-duty)
+## Over time
+
+[![The Standing tab with everyone on: your prestige beside your rivals', and your funds below.](images/help/standing-everyone.png)](images/help/standing-everyone.png)
+*The Standing tab with everyone on: your prestige beside your rivals', and your funds below.*
+
+The Public Affairs Office's Standing tab draws your prestige and funds season by season, with the race's goals, your budget reviews and any crews you lost marked on the lines. Everyone adds your rivals' prestige, which is public, and only ever from resolved seasons. Their funds stay secret.
+
+**See also:** [Money and the budget review](Money-and-the-budget-review) · [Winning the game](Winning-the-game) · [PR duty](PR-duty) · [The race](The-race)

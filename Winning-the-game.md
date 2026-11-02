@@ -1,7 +1,7 @@
 The host picks a list of goals for each game, such as the first satellite in orbit and the first person in space; the Museum's Race tab shows them. The first agency to reach all of them wins.
 
-[![The race is decided: the result over the Space Complex.](images/help/result-won.jpg)](images/help/result-won.jpg)
-*The race is decided: the result over the Space Complex.*
+[![The race is decided: the result, with the whole game's prestige, over the Space Complex.](images/help/result-won.jpg)](images/help/result-won.jpg)
+*The race is decided: the result, with the whole game's prestige, over the Space Complex.*
 
 A goal counts when you achieve it, or when a bigger goal you achieve credits it. On a crewed flight it counts only if the crew comes home.
 
