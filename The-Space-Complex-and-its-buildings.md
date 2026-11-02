@@ -10,7 +10,7 @@ Your agency lives in the Space Complex, the hub. Click a building to go in; the 
 - Mission Control: the flight controllers, and the missions in flight.
 - Astronaut Complex: the astronauts, their training and PR duty.
 - SET Centre: the engineers, and Payload R&D.
-- Public Affairs Office: the budget, prestige and the news.
+- Public Affairs Office: the budget, prestige, the news, and on its Standing tab your prestige and funds over time, with your rivals' prestige beside yours.
 - Museum: the race, your achievements, flights, the memorial, the encyclopedia and the archive.
 - Intelligence Office: its level, its operations against rivals, personnel files and poaching offers.
 
