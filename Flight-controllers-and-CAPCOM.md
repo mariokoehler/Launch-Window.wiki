@@ -1,4 +1,4 @@
-Flight controllers sit at consoles during a mission. Each console reads one controller's skill: Propulsion, Trajectory & guidance, Spacecraft systems, Crew & payload, or Mission operations; a Flight Director's console reads the average of all five, and grows all five a little. Their skills set the saving throw when a step goes wrong.
+Flight controllers sit at consoles during a mission. Each console reads one controller's skill: Propulsion, Trajectory & guidance, Spacecraft systems, Crew & payload, or Mission operations; a Flight Director's console reads the average of all five, and grows all five a little, so the room people leave themselves applies: a Flight Director is broad, not deep. Their skills set the saving throw when a step goes wrong.
 
 [![Mission Control: the flight controllers and the missions they're on.](images/help/mc-overview.png)](images/help/mc-overview.png)
 *Mission Control: the flight controllers and the missions they're on.*

@@ -22,6 +22,6 @@ Experts can improve the saving throw, and so can the trait Cool under pressure. 
 
 ## After each season
 
-Each component's reliability moves with how it did: success and minor glitches raise it toward its maximum, a failure lowers it, never below where it started. Every astronaut aboard grows all their skills, and each controller the skills their console used.
+Each component's reliability moves with how it did: success and minor glitches raise it toward its maximum, a failure lowers it, never below where it started. Every astronaut aboard grows the skills their seat used, and the others by 33 % of that; each controller grows the skills their console used.
 
 **See also:** [Experts](Experts) · [Flight controllers and CAPCOM](Flight-controllers-and-CAPCOM) · [Team chemistry](Team-chemistry) · [Prestige and goals](Prestige-and-goals) · [Findings](Findings) · [Traits](Traits)

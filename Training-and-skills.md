@@ -11,7 +11,7 @@ Every new hire starts with it, and you can't skip it or cut it short, though bad
 
 Advanced training takes 3 seasons and raises the skill you choose. Permanent training repeats advanced rounds until the skill reaches the level you set, and stops early once a round gains next to nothing. Pulling someone out pays the share of the round done; Expert training pays nothing. Training is free.
 
-Growth slows as a skill nears 100, and a higher learning potential makes it faster.
+Growth slows as a skill nears its ceiling, and a higher learning potential makes it faster. The ceiling is personal: 100 at first, then lower by 50 % of every point their other skills hold above 75, added up. So someone can become the best there is at one thing, or be very good at a couple, but never world-class at everything. Nobody ever loses a skill to it; a skill above its ceiling just stops growing. On a person's page, a tick on the skill's bar marks the ceiling.
 
 ## On the job
 

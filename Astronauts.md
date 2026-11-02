@@ -1,4 +1,4 @@
-Astronauts fly crewed missions and sit at CAPCOM. Each crew seat reads one person's skill, and everyone aboard grows all five of their skills from the flight.
+Astronauts fly crewed missions and sit at CAPCOM. Each crew seat reads one person's skill. Everyone aboard grows the skills their seat used, and their other skills by 33 % of that.
 
 [![The Astronaut Complex.](images/help/ac-overview.png)](images/help/ac-overview.png)
 *The Astronaut Complex.*
