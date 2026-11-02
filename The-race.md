@@ -3,7 +3,7 @@ Every agency in the game races for the same goals, each with its own copy of its
 [![The race in the Museum: every agency's progress on the game's goals.](images/help/museum-race.png)](images/help/museum-race.png)
 *The race in the Museum: every agency's progress on the game's goals.*
 
-The Museum's Race tab shows the game's listed goals and every agency's progress, by agency and director. What rivals are doing beyond that is hidden: that's what the Intelligence Office is for.
+The Museum's Race tab shows the game's listed goals and every agency's progress, by agency and director, and each agency's prestige, which is public. What rivals are doing beyond that is hidden: that's what the Intelligence Office is for.
 
 Each turn report's news carries a real event from the same season of the real space race.
 
