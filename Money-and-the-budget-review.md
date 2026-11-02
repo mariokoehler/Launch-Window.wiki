@@ -5,7 +5,7 @@ Your agency starts with 25,000 in funds, 250 prestige and 3,000 in funding a sea
 
 ## Income
 
-Funding is the main income. Missions and goals pay prestige, not money, and prestige sets your funding. Money also comes from contracts, from refunds when you scrub or cancel a mission, and from turning prestige into funds while in debt.
+Funding is the main income. Missions and goals pay prestige, not money, and prestige sets your funding. Money also comes from contracts, from refunds when you scrub or cancel a mission, and from turning prestige into funds.
 
 Every 16 seasons of your agency, a budget review turns your prestige into the funding rate for the next 16. The Public Affairs Office shows your bracket and what the next review would pay.
 
@@ -26,6 +26,10 @@ Every season, before the funding arrives, you pay:
 
 ## Debt
 
-Funds can go below zero. In debt you can't spend on anything new, and the Intelligence Office loses a level each turn; nothing else happens. While in debt, the Public Affairs Office can turn prestige into funds at 2 funds a point, enough to clear the debt and leave 2 seasons of running costs in the bank. Prestige spent this way is missing at the next review, so keep it for emergencies.
+Funds can go below zero. In debt you can't spend on anything new, and the Intelligence Office loses a level each turn; nothing else happens.
+
+## Converting prestige
+
+At any time the Public Affairs Office can turn prestige into funds at 2 funds a point, up to 2 seasons of running costs in the bank. In debt, the money clears the debt first. You can convert more than once a turn, but together a turn's conversions raise no more than the first one could have. It's a poor price: a point usually earns far more at a review, and prestige spent this way is missing there, so keep it for emergencies.
 
 **See also:** [Prestige and goals](Prestige-and-goals) · [Salaries](Salaries) · [Random events](Random-events)
