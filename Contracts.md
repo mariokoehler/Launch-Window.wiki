@@ -18,7 +18,7 @@ Headquarters' Contracts screen shows every listing on offer, the same for every 
 
 You can apply for one listing a turn, and only while you have no active contract. Applications are sealed: nobody sees who applied, and you can change or withdraw yours until the turn resolves.
 
-When it resolves, the applicants are ranked by their score: the reliability of the weakest component the contract flight would use, plus their record in the line, +3 for each contract flown and −6 for each one that failed or lapsed, within 15 either way. Scores are taken from the start of the turn, ties are drawn by lot, and an application is void if you no longer qualify then. Crew and controllers don't count: clients judge the hardware. The best 3 win tiers 1 to 3, which pay 60, 40 and 25 % over the launch cost. A fourth applicant and later get nothing. The news names the winners, but never the ranking.
+When it resolves, the applicants are ranked by their score: the reliability of the weakest component the contract flight would use, plus their record in the line, +3 for each contract flown and −6 for each one that failed or lapsed, within 15 either way. Scores are taken from the start of the turn, ties are drawn by lot, and an application is void if you no longer qualify then. Crew and controllers don't count: clients judge the hardware. The best 3 win tiers 1 to 3, which pay 60, 40 and 25 % over the launch cost. A crewed flight pays a crew premium on top, for the risk to its crew: 1,000, 670 and 420 a seat, by tier. A fourth applicant and later get nothing. The news names the winners, but never the ranking.
 
 ## Flying it
 
