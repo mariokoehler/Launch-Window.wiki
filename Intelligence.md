@@ -26,6 +26,10 @@ An operation against a rival succeeds 85 % of the time, less 15 points for each 
 
 Your own side's hardware is always known. The other side's means little until your analysts explain it: each season there's a 25 % chance at level 1, 50 % at level 2 and 80 % at level 3 that they explain one program or rocket that an agency on the other side has open. Dossiers show what's been explained with a plain line on what it does and its nearest match on your side, and it opens a file; the rest show as a name, "not yet analysed". What they learn stays with you, even if the office shrinks, and a quiet season tells you nothing. Once the race is decided, everything is explained. In a game with nobody on the other side, none of this applies.
 
+## Failed attempts
+
+A program can be built in secret, but a rocket that fails on the pad or in flight can't be hidden. From level 1, every rival's mission that ends on a failure reaches your turn report the season after, with no roll, and counter-intelligence can't stop it. NASA-side failures are read in the press, Soviet-side ones picked up by tracking stations. Level 1 learns the program and roughly where it failed: on the pad, during launch, in flight or on the way home. Level 2 adds the flight and the step, level 3 the part your analysts suspect. A glitch the mission survives stays secret. Each rival's folder keeps the last 24, as seen at the level you had then.
+
 There is no sabotage: intelligence only ever finds things out.
 
 **See also:** [Poaching](Poaching) · [The race](The-race) · [Hiring](Hiring)
