@@ -9,6 +9,8 @@ Funding is the main income. Missions and goals pay prestige, not money, and pres
 
 Every 16 seasons of your agency, a budget review turns your prestige into the funding rate for the next 16. The Public Affairs Office shows your bracket and what the next review would pay.
 
+From review 2 on, prestige pays less near the top of a bracket: past 50 % of its prestige range, each point earns 30 % of what it earned below. A dominant agency is still the best funded, by less.
+
 If your prestige fell short of a review's minimum, the next review's bracket moves down by that shortfall, so one bad stretch isn't counted twice.
 
 Between reviews, funding follows your prestige up but never down: once the first review has set your rate, each season your prestige is higher than ever since the last review, the review in force pays for the difference straight away. Extra funding from events stays on top.
