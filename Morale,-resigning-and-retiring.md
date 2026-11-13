@@ -5,6 +5,14 @@ Morale runs from 0 to 100. Busy people (on R&D, on a mission, in training or on 
 
 A department's average morale also sets how good its candidates are.
 
+## Pay and morale
+
+Pay sets how far work can fill morale: for every percent someone is paid below what they expect, their morale can rise 3 points less than 100, and above that it drifts down 2 a season. The person page marks the line on the morale bar.
+
+## Morale at work
+
+From 80, people's skills count 5 % more on missions and in R&D; below 50, 5 % less. Mission plans and R&D forecasts already include it.
+
 ## Leaving
 
 - At 35 or below, a person resigns.

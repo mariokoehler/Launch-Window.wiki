@@ -2,7 +2,7 @@ A program opens the missions you can fly: Sputnik 1 its satellite flights, Vosto
 
 ## Opening a program
 
-[![A program's details: what it costs to open and the components it grants.](images/help/hq-details-vostok.jpg)](images/help/hq-details-vostok.jpg)
+[![A program's details: what it costs to open and the components it grants.](images/help/hq-details-vostok.png)](images/help/hq-details-vostok.png)
 *A program's details: what it costs to open and the components it grants.*
 
 - It needs a free place in Headquarters. Each Headquarters level runs more programs at once.
