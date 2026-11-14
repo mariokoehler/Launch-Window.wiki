@@ -28,6 +28,7 @@
 
 - [Planning and launching a mission](Planning-and-launching-a-mission)
 - [How mission steps are decided](How-mission-steps-are-decided)
+- [Investigations](Investigations)
 - [Experts](Experts)
 - [Flight controllers and CAPCOM](Flight-controllers-and-CAPCOM)
 
